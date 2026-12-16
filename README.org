@@ -4,7 +4,7 @@ A portable, dependency-free set of utilities to manipulate strings in Common Lis
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/diogoalexandrefranco/cl-strings.git |
-| commit  | 903f58d                                                    |
+| commit  | 96533e8                                                    |
 | systems | cl-strings                                                 |
 |---------+------------------------------------------------------------|
   
